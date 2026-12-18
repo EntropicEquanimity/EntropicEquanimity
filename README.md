@@ -36,7 +36,7 @@ Agent-driven video pipeline with a person in control: agents take a short video 
 <td width="50%" valign="top">
 
 ### [BlondieBuilder](https://github.com/EntropicEquanimity/BlondieBuilder)
-Agent-driven build and CI tool for games: AI agents test and build through an MCP server, and publishing needs a person. **Go.**
+Agent-driven build and CI tool for games: AI agents test and build through an MCP server, and an agent's publish or delete waits for a person to approve it. **Go.**
 
 **314×** smaller: median build digest an agent reads compared with the raw log (161 jobs).
 
